@@ -1,11 +1,12 @@
 ---
-title: Rowan Essam Digital Twin
+title: Rowan Digital Twin
 emoji: 🤖
 colorFrom: blue
 colorTo: indigo
 sdk: gradio
 app_file: app.py
 pinned: false
+license: mit
 ---
 
 # Rowan Essam - Digital Twin
